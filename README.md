@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="assets/logo.svg" alt="Gothalo AI logo" width="360" />
+
 
 <br/>
 
