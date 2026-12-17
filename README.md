@@ -1,18 +1,22 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:06B6D4&height=260&section=header&text=Gothalo%20AI&fontSize=76&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Many%20agents.%20One%20conversation.&descSize=22&descAlignY=58" alt="Gothalo AI"/>
+
+<a href="#-about">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=48&lines=Many+agents.+One+conversation.;LangGraph+Orchestration+%7C+Express+Microservices+%7C+RAG;Chat+%C2%B7+Web+Search+%C2%B7+Image+Gen+%C2%B7+PDF+%26+PPT+%C2%B7+RAG" alt="Typing animation"/>
+</a>
+
+<br/>
+
 <img src="assets/logo.svg" alt="Gothalo AI logo" width="360" />
 
-# Gothalo AI
+<br/>
 
-**Many agents. One conversation.**
+![Status](https://img.shields.io/badge/status-ready%20to%20deploy-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)
+![Architecture](https://img.shields.io/badge/architecture-multi--agent-8B5CF6?style=for-the-badge&logo=langchain&logoColor=white)
+![Workspaces](https://img.shields.io/badge/monorepo-npm%20workspaces-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
-A multi-agent AI platform for chat, web search, image generation, document creation, and RAG, built with React, Express, and npm workspaces.
-
-<br />
-
-![Status](https://img.shields.io/badge/status-ready%20to%20deploy-10B981?style=for-the-badge)
-
-<br />
+<br/>
 
 ![npm workspaces](https://img.shields.io/badge/npm_workspaces-CB3837?style=flat-square&logo=npm&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -27,9 +31,15 @@ A multi-agent AI platform for chat, web search, image generation, document creat
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
 
-</div>
+<br/>
 
----
+[About](#-about) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Architecture](#-architecture) · [Project Structure](#-project-structure) · [Getting Started](#-getting-started) · [Deployment](#-deployment) · [Roadmap](#-roadmap)
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:8B5CF6,100:0F172A&height=3" alt="divider"/>
+
+</div>
 
 > [!TIP]
 > 🚀 **Ready to Deploy.** Gothalo AI is feature-complete for its initial release. See [Deployment](#-deployment) to get it running.
@@ -185,6 +195,8 @@ docker compose up -d --build
 
 ## 🗺️ Roadmap
 
+![Progress](https://img.shields.io/badge/progress-6%20of%208%20milestones-10B981?style=for-the-badge)
+
 - [x] 💬 AI chat
 - [x] 🤝 LangGraph multi-agent orchestration
 - [x] 🌐 Internet search agent
@@ -206,6 +218,8 @@ A license has not yet been specified for this project.
 
 <div align="center">
 
-**Gothalo AI** · Many agents. One conversation.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3800&pause=1400&color=38BDF8&center=true&vCenter=true&width=520&height=34&lines=Gothalo+AI+%C2%B7+Many+agents.+One+conversation.;Orchestrated+with+LangGraph+%7C+Built+by+Sujan+Bhandari" alt="Footer"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:06B6D4&height=120&section=footer" alt="Footer wave"/>
 
 </div>
